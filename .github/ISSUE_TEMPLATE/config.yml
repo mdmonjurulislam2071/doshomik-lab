@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Your board
+    url: https://doshomikielts.com/dev/board
+    about: Submit a finished task, research report or bug investigation here.
+  - name: Developer guide
+    url: https://github.com/DoshomikIELTS/doshomik-lab/blob/main/docs/guide/README.md
+    about: Set-up, the development cycle and conventions.
